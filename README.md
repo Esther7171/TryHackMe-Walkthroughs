@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/Platform-TryHackMe-red)
 ![Focus](https://img.shields.io/badge/Focus-Penetration%20Testing-blue)
 ![Level](https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-brightgreen)
-![Labs](https://img.shields.io/badge/Labs-146-blueviolet)
+![Labs](https://img.shields.io/badge/Labs-147-blueviolet)
 ![License](https://img.shields.io/github/license/Esther7171/TryHackMe-Walkthroughs)
 
 </div>
@@ -16,19 +16,19 @@
 
 # TryHackMe Walkthroughs & Writeups
 
-146 TryHackMe walkthroughs and writeups, one for every room I have completed: the steps I took, the commands that worked and what I learned along the way. Each room has its own folder under [`Room/`](./Room) with a step-by-step writeup.
+147 TryHackMe walkthroughs and writeups, one for every room I have completed: the steps I took, the commands that worked and what I learned along the way. Each room has its own folder under [`Room/`](./Room) with a step-by-step writeup.
 
 They cover web exploitation, CVE research, Linux and Windows privilege escalation, container escapes, binary exploitation, DFIR, OSINT and AI/LLM security, from beginner rooms to hard CTF boxes.
 
 **Read them on the website:** [deathesther.tech/writeups](https://deathesther.tech/writeups/), with search, difficulty filters and flags hidden until you ask for them.
 
-**Rooms:** 85 Easy, 37 Medium, 8 Hard, 16 Info. Rooms marked `only flag` hold the answers only; the full walkthrough is still to be written.
+**Rooms:** 86 Easy, 37 Medium, 8 Hard, 16 Info. Rooms marked `only flag` hold the answers only; the full walkthrough is still to be written.
 
 ---
 
 ## Walkthroughs
 
-All 146 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [deathesther.tech/writeups](https://deathesther.tech/writeups/) with search and filters.
+All 147 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [deathesther.tech/writeups](https://deathesther.tech/writeups/) with search and filters.
 
 | Room | Difficulty | OS | Description | Topics |
 |:---|:---:|:---:|---|---|
@@ -92,6 +92,7 @@ All 146 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [
 | [HackPark](./Room/HackPark/Readme.md) | ${\color{#d29922}\textsf{Medium}}$ | Windows | Bruteforce a websites login with Hydra, identify and use a public exploit then escalate your privileges on this Windows machine! | `Hydra`, `RCE` & `WinPEAS` `CTF` `only flag` |
 | [HaskHell](./Room/HaskHell/readme.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | Teach your CS professor that his PhD isn't in security. | `Python` |
 | [hc0n Christmas CTF](./Room/hc0n%20Christmas%20CTF/readme.md) | ${\color{#f85149}\textsf{Hard}}$ | Linux | Hack the planet | `CTF` |
+| [HealthGPT](./Room/HealthGPT/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ |  | An AI security challenge where a prompt injection tricks a chatbot into leaking data it was told to protect. | `Prompt injection` |
 | [Hidden Deep Into my Heart](./Room/Hidden-Deep-Into-my-Heart/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Web | Find what's hidden deep inside this website. | `Web Enumeration` |
 | [Hijack](./Room/Hijack/Readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Misconfigs conquered, identities claimed. | `Misconfiguration` |
 | [Hydra](./Room/Hydra/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Learn about and use Hydra, a fast network logon cracker, to bruteforce and obtain a website's credentials | `Tool Guide` |
