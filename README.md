@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/Platform-TryHackMe-red)
 ![Focus](https://img.shields.io/badge/Focus-Penetration%20Testing-blue)
 ![Level](https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-brightgreen)
-![Labs](https://img.shields.io/badge/Labs-145-blueviolet)
+![Labs](https://img.shields.io/badge/Labs-146-blueviolet)
 ![License](https://img.shields.io/github/license/Esther7171/TryHackMe-Walkthroughs)
 
 </div>
@@ -16,19 +16,19 @@
 
 # TryHackMe Walkthroughs & Writeups
 
-145 TryHackMe walkthroughs and writeups, one for every room I have completed: the steps I took, the commands that worked and what I learned along the way. Each room has its own folder under [`Room/`](./Room) with a step-by-step writeup.
+146 TryHackMe walkthroughs and writeups, one for every room I have completed: the steps I took, the commands that worked and what I learned along the way. Each room has its own folder under [`Room/`](./Room) with a step-by-step writeup.
 
 They cover web exploitation, CVE research, Linux and Windows privilege escalation, container escapes, binary exploitation, DFIR, OSINT and AI/LLM security, from beginner rooms to hard CTF boxes.
 
 **Read them on the website:** [deathesther.tech/writeups](https://deathesther.tech/writeups/), with search, difficulty filters and flags hidden until you ask for them.
 
-**Rooms:** 85 Easy, 36 Medium, 8 Hard, 16 Info. Rooms marked `only flag` hold the answers only; the full walkthrough is still to be written.
+**Rooms:** 85 Easy, 37 Medium, 8 Hard, 16 Info. Rooms marked `only flag` hold the answers only; the full walkthrough is still to be written.
 
 ---
 
 ## Walkthroughs
 
-All 145 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [deathesther.tech/writeups](https://deathesther.tech/writeups/) with search and filters.
+All 146 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [deathesther.tech/writeups](https://deathesther.tech/writeups/) with search and filters.
 
 | Room | Difficulty | OS | Description | Topics |
 |:---|:---:|:---:|---|---|
@@ -161,6 +161,7 @@ All 145 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [
 | [UltraTech](./Room/UltraTech/readme.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | The basics of Penetration Testing, Enumeration, Privilege Escalation and WebApp testing | CTF |
 | [Valenfind](./Room/Valenfind/readme.md) | ${\color{#d29922}\textsf{Medium}}$ | Web | Can you find vulnerabilities in this new dating app? | `LFI` |
 | [Void Execution](./Room/Void%20Execution/readme.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | Learn how to bypass restrictions in Linux exploit development. | `Binary Exploitation` `only flag` |
+| [Voyage](./Room/Voyage/readme.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | A Joomla web exploit, an SSH pivot into an internal network, and an insecure pickle deserialization leading to RCE. | `CVE-2023-23752` `Deserialization` |
 | [Vulnerabilities 101](./Room/Vulnerabilities%20101/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Any | Understand the flaws of an application and apply your researching skills on some vulnerability databases. | Info |
 | [VulnNet Active](./Room/VulnNet-Active/Readme.md) | ${\color{#8b949e}\textsf{Info}}$ |  |  | `SMB` `Hash cracking` `Metasploit` |
 | [VulnNet Endgame](./Room/VulnNet-Endgame/Readme.md) | ${\color{#8b949e}\textsf{Info}}$ |  |  | `only flag` |
