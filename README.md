@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/Platform-TryHackMe-red)
 ![Focus](https://img.shields.io/badge/Focus-Penetration%20Testing-blue)
 ![Level](https://img.shields.io/badge/Level-Beginner%20to%20Intermediate-brightgreen)
-![Labs](https://img.shields.io/badge/Labs-144-blueviolet)
+![Labs](https://img.shields.io/badge/Labs-145-blueviolet)
 ![License](https://img.shields.io/github/license/Esther7171/TryHackMe-Walkthroughs)
 
 </div>
@@ -16,19 +16,19 @@
 
 # TryHackMe Walkthroughs & Writeups
 
-144 TryHackMe walkthroughs and writeups, one for every room I have completed: the steps I took, the commands that worked and what I learned along the way. Each room has its own folder under [`Room/`](./Room) with a step-by-step writeup.
+145 TryHackMe walkthroughs and writeups, one for every room I have completed: the steps I took, the commands that worked and what I learned along the way. Each room has its own folder under [`Room/`](./Room) with a step-by-step writeup.
 
 They cover web exploitation, CVE research, Linux and Windows privilege escalation, container escapes, binary exploitation, DFIR, OSINT and AI/LLM security, from beginner rooms to hard CTF boxes.
 
 **Read them on the website:** [deathesther.tech/writeups](https://deathesther.tech/writeups/), with search, difficulty filters and flags hidden until you ask for them.
 
-**Rooms:** 84 Easy, 36 Medium, 8 Hard, 16 Info. Rooms marked `only flag` hold the answers only; the full walkthrough is still to be written.
+**Rooms:** 85 Easy, 36 Medium, 8 Hard, 16 Info. Rooms marked `only flag` hold the answers only; the full walkthrough is still to be written.
 
 ---
 
 ## Walkthroughs
 
-All 144 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [deathesther.tech/writeups](https://deathesther.tech/writeups/) with search and filters.
+All 145 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [deathesther.tech/writeups](https://deathesther.tech/writeups/) with search and filters.
 
 | Room | Difficulty | OS | Description | Topics |
 |:---|:---:|:---:|---|---|
@@ -77,6 +77,7 @@ All 144 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [
 | [Dig Dug](./Room/Dig%20Dug/Readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Any | Turns out this machine is a DNS server - it's time to get your shovels out! | `DNS Enumeration` |
 | [Directory](./Room/Directory/Readme.md) | ${\color{#f85149}\textsf{Hard}}$ | Any | Do you have what it takes to crack this case? | `DFIR` |
 | [Dogcat](./Room/Dogcat/readme.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | I made a website where you can look at pictures of dogs and/or cats! Exploit a PHP application via LFI and break out of a docker container. | CTF `Web` `only flag` |
+| [Dreaming](./Room/Dreaming/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | A beginner friendly machine focused on web exploitation and privilege escalation. | `CVE-2020-29607` `LFI` `File upload` |
 | [Dumping Router Firmware](./Room/Dumping-Router-Firmware/readme.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | Have you ever been curious about how your router works? What OS it runs? What makes it tick? | `Firmware Analysis` `only flag` |
 | [Eavesdropper](./Room/Eavesdropper/Readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Listen closely, you might hear a password! | `CTF` , `PATH hijacking` |
 | [Erlang/OTP SSH CVE-2025-32433](./Room/Erlang-OTP%20SSH_CVE-2025-32433/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Learn about and exploit Erlang/OTP SSH CVE-2025-32433 in a lab setup. | `CVE-2025-32433` |
