@@ -96,7 +96,7 @@ All 143 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [
 | [Hydra](./Room/Hydra/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Learn about and use Hydra, a fast network logon cracker, to bruteforce and obtain a website's credentials | `Tool Guide` |
 | [Ice](./Room/Ice/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Windows | Deploy & hack into a Windows machine, exploiting a very poorly secured media server | Buffer overflow in Icecast 2.0.1 allows remote attackers to execute arbitrary code via an HTTP request `CVE-2004-1561` |
 | [IDOR](./Room/IDOR/Readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Web | Learn how to find and exploit IDOR vulnerabilities in a web application giving you access to data that you shouldn't have. | `Learn idor` |
-| [Ignite](./Room/Ignite/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | A new start-up has a few issues with their web server | `CMS` `RCE` `only flag` |
+| [Ignite](./Room/Ignite/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | A new start-up has a few issues with their web server | `CMS` `RCE` |
 | [Inside a Computer System](./Room/Inside%20a%20Computer%20System/Readme.md) | ${\color{#8b949e}\textsf{Info}}$ | Web | This room covers the basic components of a computer system. | `Info` |
 | [Introductory Networking](./Room/Introductory%20Networking/Readme.md) | ${\color{#8b949e}\textsf{Info}}$ |  | An introduction to networking theory and basic networking tools |  |
 | [Jacob the Boss](./Room/Jacob%20the%20Boss/Readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Find a way in and learn a little more. | `CVE-2010-0738` |
