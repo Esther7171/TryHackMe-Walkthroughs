@@ -22,7 +22,7 @@ They cover web exploitation, CVE research, Linux and Windows privilege escalatio
 
 **Read them on the website:** [deathesther.tech/writeups](https://deathesther.tech/writeups/), with search, difficulty filters and flags hidden until you ask for them.
 
-**Rooms:** 83 Easy, 36 Medium, 8 Hard, 16 Info. Rooms marked `only flag` hold the answers only; the full walkthrough is still to be written.
+**Rooms:** 84 Easy, 36 Medium, 8 Hard, 16 Info. Rooms marked `only flag` hold the answers only; the full walkthrough is still to be written.
 
 ---
 
@@ -144,7 +144,7 @@ All 144 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [
 | [Speed Chatting](./Room/Speed%20Chatting/Readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Web | Can you hack as fast as you can chat? | `RCE` |
 | [Startup](./Room/Startup/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Abuse traditional vulnerabilities via untraditional means. | CTF |
 | [Steel Mountain](./Room/Steel%20Mountain/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Hack into a Mr. Robot themed Windows machine. Use metasploit for initial access, utilise powershell for Windows privilege escalation enumeration and learn a new technique to get Administrator access. | `CVE-2014-6287` |
-| [TechSupp0rt: 1](./Room/TechSupp0rt1/readme.md) |  |  |  | `SMB` `WordPress` `Metasploit` |
+| [TechSupp0rt: 1](./Room/TechSupp0rt1/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Hack into the scammer's under-development website to foil their plans. | `SMB` `WordPress` `Metasploit` |
 | [The CIA Triad](./Room/The%20CIA%20Triad/readme.md) | ${\color{#8b949e}\textsf{Info}}$ |  | Understand the CIA Triad and how it shapes cyber security mindset. |  |
 | [The Great Escape](./Room/The-Great-Escape/readme.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | Our devs have created an awesome new site. Can you break out of the sandbox? | `API` `Docker` |
 | [The Greenholt Phish](./Room/The%20Greenholt%20Phish/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Windows | Use the knowledge attained to analyze a malicious email. | `SOC` |
