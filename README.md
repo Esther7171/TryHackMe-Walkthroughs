@@ -168,7 +168,7 @@ All 143 TryHackMe walkthroughs in this repository, A to Z. Each one is also on [
 | [Web Application Security](./Room/Web-Application-Security/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Web | Learn about web applications and explore some of their common security issues. | Info |
 | [Wekor](./Room/Wekor/readme.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | CTF challenge involving SQLi, WordPress, vhost enumeration and recognizing internal services. | `SQL` `WordPress` `Reverse Engineering` |
 | [Welcome](./Room/Welcome/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Learn how to use a TryHackMe room to start your upskilling in cyber security. | Info `only flag` |
-| [Wgel CTF](./Room/Wgel/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Can you exfiltrate the root flag? | CTF `only flag` |
+| [Wgel CTF](./Room/Wgel/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Can you exfiltrate the root flag? | CTF |
 | [Whiterose](./Room/Whiterose/readme.md) | ${\color{#3fb950}\textsf{Easy}}$ | Linux | Yet another Mr. Robot themed challenge. | EJS `SSTI` |
 | [Windows Fundamentals 1](./Room/Windows%20Fundamentals%201/readme.md) | ${\color{#8b949e}\textsf{Info}}$ | Windows | In part 1 of the Windows Fundamentals module, we'll start our journey learning about the Windows desktop, the NTFS file system, UAC, the Control Panel, and more.. | `Windows` |
 | [Wonderland](./Room/Wonderland-CTF/readme.md) | ${\color{#d29922}\textsf{Medium}}$ | Linux | Fall down the rabbit hole and enter wonderland | `Python` |
