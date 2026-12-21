@@ -1,0 +1,29 @@
+# When a room is pushed here, ask Vercel to rebuild deathesther.tech so /writeups
+# re-downloads this repo and recounts. Needs a repo secret VERCEL_DEPLOY_HOOK
+# (a Vercel Deploy Hook URL for the the-trace project, main branch). Until that
+# secret exists the job is a harmless no-op.
+name: Rebuild deathesther.tech
+
+on:
+  push:
+    branches: [main]
+
+# let the readme-table bot's commit finish first; only the newest push needs to rebuild
+concurrency:
+  group: rebuild-trace
+  cancel-in-progress: true
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the Vercel deploy hook
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "VERCEL_DEPLOY_HOOK is not set yet; skipping the rebuild."
+            exit 0
+          fi
+          curl -fsS -X POST "$HOOK" > /dev/null
+          echo "Asked Vercel to rebuild deathesther.tech."
